@@ -1,0 +1,82 @@
+{
+  "vibrant": {
+    "name": "Vibrant",
+    "description": "Bold, high-contrast colors for impactful visualizations",
+    "colors": ["#6366f1", "#8b5cf6", "#ec4899", "#f43f5e", "#f97316", "#eab308", "#22c55e", "#06b6d4"],
+    "background": "#0f172a",
+    "surface": "#1e293b",
+    "text": "#f1f5f9",
+    "textMuted": "#94a3b8",
+    "grid": "#334155"
+  },
+  "ocean": {
+    "name": "Ocean",
+    "description": "Cool blues and teals for professional, calming dashboards",
+    "colors": ["#0ea5e9", "#06b6d4", "#14b8a6", "#10b981", "#059669", "#047857", "#0d9488", "#0891b2"],
+    "background": "#0c1222",
+    "surface": "#172033",
+    "text": "#e0f2fe",
+    "textMuted": "#7dd3fc",
+    "grid": "#1e3a5f"
+  },
+  "sunset": {
+    "name": "Sunset",
+    "description": "Warm gradients for engaging, energetic presentations",
+    "colors": ["#f97316", "#f59e0b", "#ef4444", "#ec4899", "#a855f7", "#8b5cf6", "#6366f1", "#3b82f6"],
+    "background": "#1a0a0a",
+    "surface": "#2d1515",
+    "text": "#fef2f2",
+    "textMuted": "#fca5a5",
+    "grid": "#3d2020"
+  },
+  "monochrome": {
+    "name": "Monochrome",
+    "description": "Elegant grayscale for print-friendly, minimalist charts",
+    "colors": ["#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0", "#f1f5f9"],
+    "background": "#ffffff",
+    "surface": "#f8fafc",
+    "text": "#0f172a",
+    "textMuted": "#64748b",
+    "grid": "#e2e8f0"
+  },
+  "forest": {
+    "name": "Forest",
+    "description": "Natural greens for environmental or health-related data",
+    "colors": ["#166534", "#15803d", "#22c55e", "#4ade80", "#86efac", "#a3e635", "#84cc16", "#65a30d"],
+    "background": "#052e16",
+    "surface": "#0a3d21",
+    "text": "#dcfce7",
+    "textMuted": "#86efac",
+    "grid": "#14532d"
+  },
+  "neon": {
+    "name": "Neon",
+    "description": "High-energy neon glow for tech and gaming dashboards",
+    "colors": ["#818cf8", "#a78bfa", "#f472b6", "#fb7185", "#fb923c", "#facc15", "#4ade80", "#22d3ee"],
+    "background": "#030712",
+    "surface": "#111827",
+    "text": "#f9fafb",
+    "textMuted": "#9ca3af",
+    "grid": "#1f2937"
+  },
+  "corporate": {
+    "name": "Corporate",
+    "description": "Professional, balanced palette for business reports",
+    "colors": ["#2563eb", "#3b82f6", "#60a5fa", "#1d4ed8", "#7c3aed", "#a855f7", "#0ea5e9", "#06b6d4"],
+    "background": "#ffffff",
+    "surface": "#f8fafc",
+    "text": "#1e293b",
+    "textMuted": "#64748b",
+    "grid": "#e2e8f0"
+  },
+  "accessible": {
+    "name": "Accessible",
+    "description": "WCAG AA compliant, colorblind-safe palette (Wong palette based)",
+    "colors": ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#D55E00", "#56B4E9", "#F0E442", "#000000"],
+    "background": "#ffffff",
+    "surface": "#f5f5f5",
+    "text": "#1a1a1a",
+    "textMuted": "#666666",
+    "grid": "#e0e0e0"
+  }
+}

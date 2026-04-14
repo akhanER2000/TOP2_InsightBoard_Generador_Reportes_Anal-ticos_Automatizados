@@ -1,0 +1,201 @@
+id_respuesta,edad,genero,nivel_educacion,salario_mensual,satisfaccion_laboral,horas_trabajo_semanal,usa_transporte_publico,calificacion_servicio,comentario,ciudad
+1,,Prefiero no decir,Postgrado,1827897,2,25,Sí,3.2,"Podría mejorar",Rancagua
+2,63,Prefiero no decir,Básica,542972,5,53,No,1.1,"Necesita más opciones",Antofagasta
+3,53,No binario,Postgrado,2145111,4,27,No,0.6,"Regular",Temuco
+4,19,Femenino,Universitaria,1549457,1,46,No,0.5,"Buen trabajo",Puerto Montt
+5,23,No binario,Universitaria,1973289,10,25,No,3.1,"Regular",Santiago
+6,48,Femenino,Técnica,1411404,7,48,No,4.0,"Sin comentarios",Temuco
+7,39,No binario,Media,1816184,8,46,No,2.4,"Muy satisfecho",Concepción
+8,25,Prefiero no decir,Universitaria,1261363,3,25,Sí,0.4,"",Temuco
+9,61,Prefiero no decir,Universitaria,2295767,6,36,Sí,1.3,"Sin comentarios",Valparaíso
+10,48,Masculino,Universitaria,2142809,6,48,No,1.0,"Necesita más opciones",Rancagua
+11,45,Femenino,Universitaria,1718385,2,49,Sí,4.9,"Excelente servicio",La Serena
+12,27,Prefiero no decir,Técnica,,7,39,No,2.3,"Muy satisfecho",Temuco
+13,20,,Básica,2729076,10,28,Sí,1.8,"Lento pero funcional",Temuco
+14,26,Femenino,Media,1060398,9,45,,3.1,"Podría mejorar",Temuco
+15,34,Femenino,Básica,2474557,1,54,No,2.6,"Excelente servicio",Concepción
+16,65,Prefiero no decir,Postgrado,646005,3,50,No,1.8,"",Rancagua
+17,60,Masculino,Media,1828284,9,50,No,3.0,"Regular",Concepción
+18,20,Prefiero no decir,Media,2058724,10,28,No,2.0,"Sin comentarios",Valparaíso
+19,33,No binario,Postgrado,1027043,6,48,No,0.2,"Lento pero funcional",Valparaíso
+20,46,No binario,Postgrado,797449,,49,No,2.2,"Podría mejorar",Antofagasta
+21,36,Masculino,Básica,2430602,6,31,No,2.6,"Muy satisfecho",Rancagua
+22,62,Femenino,Media,654337,7,36,No,1.6,"Necesita más opciones",Rancagua
+23,55,Masculino,Universitaria,2257203,10,47,No,2.2,"Regular",Rancagua
+24,66,Femenino,Postgrado,2070978,4,36,No,4.5,"Necesita más opciones",Valparaíso
+25,61,Masculino,Postgrado,1154229,5,43,Sí,2.5,"Podría mejorar",Valparaíso
+26,19,Femenino,Media,1322333,5,32,Sí,3.8,"",Rancagua
+27,59,Masculino,Técnica,1270105,10,52,Sí,0.5,"Muy satisfecho",Antofagasta
+28,52,Femenino,Postgrado,1751482,7,41,Sí,3.4,"Sin comentarios",Puerto Montt
+29,25,Masculino,Media,2691634,7,38,Sí,4.6,"Podría mejorar",Rancagua
+30,44,Prefiero no decir,Básica,2327637,6,39,No,2.0,"Buen trabajo",Santiago
+31,35,Femenino,Técnica,502714,6,40,No,4.6,"Podría mejorar",Concepción
+32,42,Masculino,Básica,2539451,6,44,No,2.9,"Excelente servicio",Rancagua
+33,54,Masculino,Media,1481073,1,39,No,3.7,"Sin comentarios",La Serena
+34,63,Prefiero no decir,Técnica,965637,8,30,Sí,4.5,"",La Serena
+35,65,Masculino,Universitaria,819554,3,38,Sí,1.9,"",Concepción
+36,67,No binario,Media,,1,35,No,2.8,"Muy satisfecho",Antofagasta
+37,32,,Técnica,1642919,2,45,No,0.9,"",Concepción
+38,30,Masculino,Postgrado,2428466,4,,No,3.4,"Necesita más opciones",Rancagua
+39,45,No binario,Media,1911761,7,38,Sí,0.1,"Sin comentarios",La Serena
+40,61,Femenino,Media,2488646,10,51,No,0.2,"Excelente servicio",Concepción
+41,48,Masculino,Universitaria,486836,2,49,Sí,1.9,"Necesita más opciones",Temuco
+42,20,,Postgrado,525968,8,34,No,,"Lento pero funcional",Valparaíso
+43,29,Prefiero no decir,Técnica,1997188,7,32,No,3.1,"Podría mejorar",La Serena
+44,19,Prefiero no decir,Técnica,2610043,3,27,No,3.0,"Necesita más opciones",Antofagasta
+45,58,Femenino,Básica,1774685,7,42,No,0.2,"Sin comentarios",Temuco
+46,37,No binario,Media,1248985,6,44,No,4.2,"Muy satisfecho",La Serena
+47,47,Prefiero no decir,Técnica,1106443,6,46,Sí,1.9,"Regular",La Serena
+48,56,Masculino,Media,1919436,6,36,No,0.3,"Buen trabajo",Concepción
+49,63,Prefiero no decir,Universitaria,601028,9,34,Sí,1.2,"Sin comentarios",Temuco
+50,23,Masculino,Media,2215482,10,39,No,3.3,"Buen trabajo",La Serena
+51,35,No binario,Básica,2462970,8,49,No,0.3,"Muy satisfecho",Concepción
+52,39,Femenino,Básica,2184911,,36,Sí,4.8,"Podría mejorar",Antofagasta
+53,31,No binario,Postgrado,2027096,10,27,No,3.8,"Sin comentarios",Valparaíso
+54,47,No binario,Básica,1952098,2,28,Sí,2.1,"Sin comentarios",Temuco
+55,,Masculino,Postgrado,2374255,3,40,Sí,,"Excelente servicio",Rancagua
+56,57,Prefiero no decir,Básica,565654,5,38,No,3.4,"Excelente servicio",Rancagua
+57,59,Prefiero no decir,Postgrado,,,31,,4.6,"Necesita más opciones",Valparaíso
+58,60,Prefiero no decir,Media,1511872,2,50,Sí,,"Podría mejorar",Temuco
+59,45,Femenino,Técnica,2375873,3,42,Sí,,"Necesita más opciones",Temuco
+60,,Masculino,Técnica,2201214,3,33,No,,"Buen trabajo",Concepción
+61,66,Femenino,Básica,2369011,1,50,Sí,4.7,"Sin comentarios",Antofagasta
+62,39,Femenino,Básica,506546,8,49,No,4.4,"Podría mejorar",Antofagasta
+63,62,No binario,Universitaria,640248,,52,No,4.7,"Necesita más opciones",Temuco
+64,33,No binario,Media,1590469,3,53,No,5.0,"",Valparaíso
+65,63,No binario,Postgrado,883068,3,45,,4.6,"Podría mejorar",Concepción
+66,46,Masculino,Media,883731,8,25,No,,"Lento pero funcional",La Serena
+67,48,Masculino,Universitaria,1416052,7,39,No,3.8,"Sin comentarios",La Serena
+68,28,Femenino,Básica,1470671,4,44,Sí,4.4,"",Santiago
+69,26,Femenino,Postgrado,,4,36,No,2.3,"Regular",Concepción
+70,42,Femenino,Universitaria,1409712,8,42,No,0.5,"Muy satisfecho",Rancagua
+71,22,Masculino,Básica,2654722,8,54,Sí,3.4,"Sin comentarios",Temuco
+72,61,Prefiero no decir,Básica,2264217,4,35,,5.0,"Excelente servicio",Puerto Montt
+73,35,No binario,Universitaria,,4,26,Sí,1.3,"Sin comentarios",Concepción
+74,63,Femenino,Básica,2757799,6,25,Sí,1.4,"Podría mejorar",La Serena
+75,48,Prefiero no decir,Básica,824977,7,36,,0.3,"Buen trabajo",Temuco
+76,38,Masculino,Media,1435968,1,48,Sí,0.9,"Sin comentarios",Santiago
+77,47,Masculino,Postgrado,1454074,1,54,No,2.4,"Excelente servicio",Rancagua
+78,65,Masculino,Básica,538196,3,44,No,3.3,"Regular",Santiago
+79,41,No binario,Universitaria,1155630,3,42,Sí,4.7,"Buen trabajo",La Serena
+80,35,Prefiero no decir,Técnica,535087,4,30,No,0.1,"Lento pero funcional",Rancagua
+81,,No binario,Media,768513,7,50,No,1.5,"Excelente servicio",Santiago
+82,62,Femenino,Universitaria,2388495,10,42,No,3.9,"Excelente servicio",Santiago
+83,41,Femenino,Básica,1944329,9,51,Sí,3.5,"Lento pero funcional",La Serena
+84,48,Masculino,Postgrado,1945562,2,43,Sí,1.2,"Muy satisfecho",Santiago
+85,64,Masculino,Universitaria,2163025,2,54,Sí,3.5,"Regular",Santiago
+86,55,Femenino,Media,,10,35,Sí,4.1,"Lento pero funcional",La Serena
+87,29,Femenino,Postgrado,2653687,8,47,Sí,4.6,"Podría mejorar",Santiago
+88,,No binario,Media,1869347,3,,Sí,0.4,"Sin comentarios",Valparaíso
+89,30,No binario,Básica,818469,3,38,Sí,0.3,"Buen trabajo",Santiago
+90,,Femenino,Técnica,2303210,3,29,No,3.6,"Lento pero funcional",La Serena
+91,48,Femenino,Básica,2376226,6,47,No,,"Necesita más opciones",Valparaíso
+92,33,Prefiero no decir,Universitaria,1015937,9,42,Sí,1.6,"Necesita más opciones",Temuco
+93,61,Femenino,Básica,,6,43,No,1.7,"Muy satisfecho",Rancagua
+94,45,No binario,Técnica,479993,7,25,Sí,3.3,"Lento pero funcional",Santiago
+95,45,Femenino,Media,855462,8,41,No,4.2,"Buen trabajo",Valparaíso
+96,22,Masculino,Técnica,1234650,9,44,No,4.8,"Regular",Santiago
+97,38,No binario,Básica,2427245,5,52,No,3.1,"Lento pero funcional",Concepción
+98,27,No binario,Postgrado,2563969,8,37,No,1.9,"Podría mejorar",Santiago
+99,27,Prefiero no decir,Técnica,1755370,8,38,Sí,2.0,"",Temuco
+100,45,Femenino,Universitaria,,8,51,No,2.8,"Sin comentarios",Antofagasta
+101,64,Prefiero no decir,Media,1197353,5,38,No,2.9,"Muy satisfecho",Puerto Montt
+102,46,No binario,Técnica,2193376,7,28,No,4.4,"Buen trabajo",Rancagua
+103,66,No binario,Postgrado,2749205,6,52,No,1.1,"Muy satisfecho",Concepción
+104,39,Prefiero no decir,Básica,1265500,6,31,No,3.2,"Sin comentarios",Temuco
+105,48,Femenino,Media,,9,,No,4.1,"Regular",Santiago
+106,34,Prefiero no decir,Universitaria,584285,8,27,No,4.9,"Regular",Santiago
+107,60,Prefiero no decir,Postgrado,1141268,9,49,Sí,1.8,"Podría mejorar",Concepción
+108,57,Masculino,Técnica,1780486,2,34,Sí,3.6,"Sin comentarios",Santiago
+109,43,No binario,Universitaria,2644599,5,37,No,4.2,"Buen trabajo",Temuco
+110,37,Prefiero no decir,Universitaria,1113562,9,36,,2.2,"Excelente servicio",Temuco
+111,60,No binario,Media,763121,5,43,No,0.0,"",Puerto Montt
+112,25,Masculino,Postgrado,1669222,2,39,No,0.5,"Sin comentarios",Concepción
+113,55,Masculino,Universitaria,2739351,9,47,No,3.1,"",Santiago
+114,62,Prefiero no decir,Técnica,2328522,4,43,Sí,1.0,"",Concepción
+115,55,Masculino,Técnica,1774356,3,44,Sí,,"Muy satisfecho",Rancagua
+116,48,Prefiero no decir,Universitaria,,3,42,No,0.5,"Excelente servicio",Valparaíso
+117,27,Masculino,Universitaria,1722030,7,50,Sí,3.0,"Sin comentarios",Valparaíso
+118,54,No binario,Postgrado,1832101,2,25,Sí,1.1,"Podría mejorar",Antofagasta
+119,37,No binario,Básica,2695478,5,44,No,3.2,"Necesita más opciones",Concepción
+120,33,No binario,Técnica,530155,8,40,Sí,3.7,"Buen trabajo",La Serena
+121,58,Masculino,Técnica,1779168,5,48,Sí,3.8,"Sin comentarios",Antofagasta
+122,24,Masculino,Básica,2886942,7,52,Sí,1.5,"Muy satisfecho",Temuco
+123,38,Masculino,Postgrado,410711,6,39,No,1.0,"Podría mejorar",Temuco
+124,19,Masculino,Postgrado,1476670,6,36,No,,"Buen trabajo",Santiago
+125,51,Femenino,Básica,2742449,10,40,No,1.9,"Muy satisfecho",Valparaíso
+126,27,Femenino,Técnica,1555652,2,50,Sí,4.7,"Regular",Rancagua
+127,41,Masculino,Técnica,2176148,6,46,No,0.3,"Sin comentarios",Rancagua
+128,66,Prefiero no decir,Técnica,,10,29,Sí,1.0,"Necesita más opciones",Antofagasta
+129,55,Masculino,Postgrado,1040909,,54,,0.7,"Excelente servicio",Puerto Montt
+130,24,No binario,Universitaria,2089581,2,33,Sí,1.4,"Buen trabajo",Rancagua
+131,55,Prefiero no decir,Básica,1949746,3,26,Sí,1.7,"Excelente servicio",Rancagua
+132,64,Masculino,Postgrado,,2,49,No,3.6,"Buen trabajo",La Serena
+133,38,Masculino,Postgrado,1220759,7,34,Sí,0.7,"Podría mejorar",Puerto Montt
+134,29,Masculino,Universitaria,2625725,10,43,No,3.7,"Necesita más opciones",Antofagasta
+135,42,Masculino,Técnica,2183590,10,39,Sí,,"Buen trabajo",Rancagua
+136,36,Femenino,Básica,2693084,2,47,No,1.6,"Muy satisfecho",Temuco
+137,57,Masculino,Básica,2246071,1,37,No,4.7,"Muy satisfecho",Santiago
+138,55,Masculino,Técnica,1453113,4,54,Sí,1.2,"Podría mejorar",Rancagua
+139,20,No binario,Media,2125083,1,47,Sí,3.1,"Buen trabajo",Concepción
+140,23,Femenino,Media,2891275,5,29,Sí,1.8,"Regular",Puerto Montt
+141,31,Masculino,Universitaria,718520,9,48,Sí,4.1,"Buen trabajo",Santiago
+142,28,Femenino,Básica,1533951,6,41,Sí,4.4,"Muy satisfecho",Santiago
+143,49,Femenino,Postgrado,,7,31,,0.8,"Excelente servicio",Antofagasta
+144,60,Femenino,Técnica,2051947,7,51,Sí,1.6,"Lento pero funcional",Rancagua
+145,,No binario,Media,,9,48,Sí,1.4,"Lento pero funcional",Santiago
+146,62,Masculino,Postgrado,1386846,8,54,Sí,2.1,"Buen trabajo",Rancagua
+147,44,Masculino,Media,2266794,8,34,No,,"Regular",Temuco
+148,52,No binario,Postgrado,2542013,1,34,Sí,2.2,"Necesita más opciones",Rancagua
+149,67,Femenino,Técnica,2307756,5,47,Sí,2.6,"Lento pero funcional",Puerto Montt
+150,64,Femenino,Media,1307669,8,31,Sí,1.8,"Excelente servicio",Temuco
+151,45,Prefiero no decir,Media,1527612,9,47,No,2.3,"Muy satisfecho",Antofagasta
+152,30,Masculino,Postgrado,1453818,10,25,No,0.6,"",Puerto Montt
+153,55,Femenino,Universitaria,1830424,5,31,No,3.1,"",Santiago
+154,46,No binario,Básica,470746,10,33,Sí,2.4,"",Santiago
+155,41,Femenino,Técnica,639126,,54,No,1.8,"Sin comentarios",La Serena
+156,23,Masculino,Media,,2,36,Sí,3.1,"Lento pero funcional",Temuco
+157,31,Femenino,Universitaria,1688649,10,43,Sí,4.1,"Muy satisfecho",Valparaíso
+158,56,Femenino,Universitaria,552463,10,45,No,0.3,"Excelente servicio",Temuco
+159,57,No binario,Técnica,732546,3,34,Sí,1.0,"",Antofagasta
+160,43,No binario,Universitaria,2513490,6,49,,,"",Rancagua
+161,67,Masculino,Básica,690470,10,42,No,3.6,"Excelente servicio",Temuco
+162,29,Femenino,Universitaria,518544,6,53,Sí,2.6,"Muy satisfecho",Temuco
+163,23,Femenino,Universitaria,2684595,9,33,No,0.7,"Podría mejorar",Concepción
+164,22,Masculino,Media,1954961,2,52,No,3.9,"Necesita más opciones",Valparaíso
+165,21,Prefiero no decir,Postgrado,2218326,2,29,,0.2,"Regular",Rancagua
+166,45,Prefiero no decir,Universitaria,2394102,9,,Sí,4.3,"Muy satisfecho",Rancagua
+167,53,Femenino,Técnica,1541724,1,36,Sí,4.4,"Sin comentarios",Antofagasta
+168,54,Masculino,Básica,702018,10,32,No,2.9,"Regular",Concepción
+169,24,Prefiero no decir,Postgrado,2270899,9,36,Sí,0.7,"Necesita más opciones",Rancagua
+170,66,,Media,871614,9,30,Sí,4.5,"Lento pero funcional",Rancagua
+171,24,Prefiero no decir,Técnica,2828103,6,37,No,2.4,"Excelente servicio",Antofagasta
+172,23,No binario,Postgrado,1976065,6,27,No,1.2,"Buen trabajo",La Serena
+173,36,Masculino,Universitaria,2653112,5,49,Sí,2.2,"Podría mejorar",Santiago
+174,34,Femenino,Técnica,1438366,6,44,Sí,4.9,"Regular",Concepción
+175,31,No binario,Básica,799133,1,25,Sí,,"Muy satisfecho",Rancagua
+176,20,Prefiero no decir,Básica,1668873,2,45,,2.7,"Muy satisfecho",Rancagua
+177,58,Masculino,Básica,1784170,7,49,,0.1,"Buen trabajo",Valparaíso
+178,37,No binario,Postgrado,2808778,8,,No,2.9,"Buen trabajo",Santiago
+179,66,No binario,Media,517363,8,52,Sí,,"",La Serena
+180,43,Femenino,Postgrado,863522,9,25,Sí,4.8,"Excelente servicio",Rancagua
+181,21,Prefiero no decir,Media,1296815,7,29,No,1.9,"Excelente servicio",Rancagua
+182,25,No binario,Media,1670695,7,52,No,4.7,"Excelente servicio",Concepción
+183,23,No binario,Postgrado,,10,32,Sí,1.6,"Necesita más opciones",Puerto Montt
+184,38,Masculino,Técnica,2506615,4,25,No,2.8,"Buen trabajo",Puerto Montt
+185,47,No binario,Básica,2457760,,26,Sí,,"Regular",Valparaíso
+186,32,Femenino,Universitaria,710557,8,,No,2.1,"Necesita más opciones",Valparaíso
+187,24,Masculino,Postgrado,2127868,7,39,,0.3,"Excelente servicio",Rancagua
+188,31,Femenino,Universitaria,2156109,,32,No,4.8,"Sin comentarios",Santiago
+189,19,Masculino,Postgrado,673028,10,30,No,4.3,"Muy satisfecho",Antofagasta
+190,64,Femenino,Técnica,1193970,4,41,Sí,2.8,"Sin comentarios",Santiago
+191,40,Prefiero no decir,Media,1882055,7,32,No,2.5,"Lento pero funcional",Puerto Montt
+192,54,Masculino,Postgrado,2564276,,49,Sí,,"Sin comentarios",La Serena
+193,48,No binario,Básica,2004458,1,36,Sí,1.9,"",Temuco
+194,34,No binario,Técnica,2021916,10,30,Sí,0.4,"Excelente servicio",Temuco
+195,22,No binario,Media,953305,2,30,No,,"Buen trabajo",Antofagasta
+196,29,Masculino,Media,1219326,10,38,No,3.8,"Necesita más opciones",Temuco
+197,46,No binario,Básica,1632341,5,28,Sí,2.4,"Buen trabajo",Rancagua
+198,54,Prefiero no decir,Técnica,1232943,9,26,Sí,,"Sin comentarios",Concepción
+199,44,Masculino,Universitaria,2078487,9,33,No,3.0,"Lento pero funcional",Santiago
+200,51,,Universitaria,2128893,2,27,Sí,0.2,"Lento pero funcional",Temuco

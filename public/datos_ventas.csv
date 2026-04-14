@@ -1,0 +1,501 @@
+fecha,producto,categoria,region,unidades,precio_unitario,descuento,total_venta,vendedor,canal
+2024-01-01,Monitor 27",Periféricos,Centro,9,349990,0,3149910,María Rodríguez,Mayorista
+2024-01-01,Teclado Mecánico,Periféricos,Oriente,1,79990,0,80054,Sofía Torres,Online
+2024-01-02,Monitor 27",Periféricos,Centro,16,349990,0,5608800,Sofía Torres,Mayorista
+2024-01-03,Hub USB-C,Accesorios,Sur,20,24990,0,501000,Laura Sánchez,Mayorista
+2024-01-03,SSD 1TB,Almacenamiento,Oriente,18,89990,0,1625003,Ana García,Mayorista
+2024-01-04,Hub USB-C,Accesorios,Occidente,19,24990,0,476709,María Rodríguez,Online
+2024-01-05,Webcam HD,Periféricos,Norte,8,49990,0,401840,Pedro Martínez,Mayorista
+2024-01-06,Monitor 27",Periféricos,Norte,17,349990,0,5983149,Andrés Ramírez,Online
+2024-01-06,Monitor 27",Periféricos,Oriente,13,349990,0,4578989,Pedro Martínez,Mayorista
+2024-01-07,Teclado Mecánico,Periféricos,Norte,16,79990,0,1289055,Diego Fernández,Mayorista
+2024-01-08,Webcam HD,Periféricos,Sur,14,49990,0,705459,Sofía Torres,Online
+2024-01-09,Auriculares BT,Audio,Norte,17,59990,0,1028805,Sofía Torres,Tienda Física
+2024-01-09,Teclado Mecánico,Periféricos,Norte,16,79990,0,1292126,María Rodríguez,Mayorista
+2024-01-10,Auriculares BT,Audio,Oriente,10,59990,0,606139,Andrés Ramírez,Mayorista
+2024-01-11,RAM 16GB,Componentes,Occidente,12,69990,0,849287,María Rodríguez,Online
+2024-01-11,RAM 16GB,Componentes,Norte,2,69990,0,141660,Andrés Ramírez,Mayorista
+2024-01-12,Mouse Inalámbrico,Periféricos,Norte,4,29990,0,121495,Pedro Martínez,Tienda Física
+2024-01-13,Teclado Mecánico,Periféricos,Norte,8,79990,15,551329,Ana García,Corporativo
+2024-01-14,Teclado Mecánico,Periféricos,Norte,16,79990,0,1298270,Carlos López,Tienda Física
+2024-01-14,Auriculares BT,Audio,Sur,16,59990,0,974430,Carlos López,Tienda Física
+2024-01-15,Hub USB-C,Accesorios,Occidente,19,24990,11,429342,Laura Sánchez,Corporativo
+2024-01-16,Teclado Mecánico,Periféricos,Sur,6,79990,19,395282,Sofía Torres,Tienda Física
+2024-01-17,Hub USB-C,Accesorios,Norte,1,24990,0,25430,Sofía Torres,Mayorista
+2024-01-17,Auriculares BT,Audio,Centro,13,59990,0,794220,Ana García,Tienda Física
+2024-01-18,Monitor 27",Periféricos,Norte,10,349990,0,3567098,Sofía Torres,Mayorista
+2024-01-19,Laptop Pro,Computadores,Oriente,15,899990,7,12805958,Andrés Ramírez,Corporativo
+2024-01-19,SSD 1TB,Almacenamiento,Sur,17,89990,0,1561650,Diego Fernández,Tienda Física
+2024-01-20,Webcam HD,Periféricos,Oriente,2,49990,0,102140,María Rodríguez,Tienda Física
+2024-01-21,Monitor 27",Periféricos,Centro,12,349990,0,4293957,Sofía Torres,Mayorista
+2024-01-22,Cargador 65W,Accesorios,Centro,3,19990,0,61361,Sofía Torres,Online
+2024-01-22,Auriculares BT,Audio,Centro,3,59990,0,184289,Laura Sánchez,Corporativo
+2024-01-23,Auriculares BT,Audio,Centro,10,59990,5,584039,Ana García,Tienda Física
+2024-01-24,Auriculares BT,Audio,Oriente,17,59990,0,1045938,Diego Fernández,Tienda Física
+2024-01-25,Mouse Inalámbrico,Periféricos,Sur,20,29990,0,615635,Andrés Ramírez,Mayorista
+2024-01-25,RAM 16GB,Componentes,Occidente,7,69990,0,503256,Carlos López,Tienda Física
+2024-01-26,Auriculares BT,Audio,Centro,19,59990,0,1171725,María Rodríguez,Corporativo
+2024-01-27,RAM 16GB,Componentes,Centro,5,69990,19,291623,Pedro Martínez,Tienda Física
+2024-01-28,Hub USB-C,Accesorios,Sur,2,24990,0,51459,María Rodríguez,Mayorista
+2024-01-28,Hub USB-C,Accesorios,Occidente,20,24990,0,514994,Laura Sánchez,Corporativo
+2024-01-29,Hub USB-C,Accesorios,Oriente,14,24990,0,360776,Andrés Ramírez,Online
+2024-01-30,Mouse Inalámbrico,Periféricos,Centro,20,29990,0,618994,Diego Fernández,Tienda Física
+2024-01-30,Laptop Pro,Computadores,Centro,17,899990,18,12957365,Sofía Torres,Online
+2024-01-31,Webcam HD,Periféricos,Sur,17,49990,21,693924,Diego Fernández,Mayorista
+2024-02-01,Laptop Pro,Computadores,Norte,6,899990,6,5250556,Diego Fernández,Mayorista
+2024-02-02,Teclado Mecánico,Periféricos,Sur,11,79990,21,719581,Diego Fernández,Tienda Física
+2024-02-02,Laptop Pro,Computadores,Oriente,11,899990,0,10256286,Carlos López,Online
+2024-02-03,Hub USB-C,Accesorios,Occidente,20,24990,21,409372,Sofía Torres,Mayorista
+2024-02-04,Monitor 27",Periféricos,Sur,8,349990,0,2905197,Diego Fernández,Mayorista
+2024-02-05,Hub USB-C,Accesorios,Oriente,2,24990,0,51899,Laura Sánchez,Mayorista
+2024-02-05,Auriculares BT,Audio,Centro,7,59990,0,436391,Laura Sánchez,Mayorista
+2024-02-06,Laptop Pro,Computadores,Sur,1,899990,0,935990,Andrés Ramírez,Online
+2024-02-07,Webcam HD,Periféricos,Norte,13,49990,5,642565,Ana García,Online
+2024-02-07,SSD 1TB,Almacenamiento,Centro,8,89990,0,749869,Laura Sánchez,Mayorista
+2024-02-08,Monitor 27",Periféricos,Sur,18,349990,0,6566932,Carlos López,Tienda Física
+2024-02-09,Mouse Inalámbrico,Periféricos,Norte,19,29990,13,517150,Pedro Martínez,Mayorista
+2024-02-10,Hub USB-C,Accesorios,Occidente,18,24990,0,469612,Andrés Ramírez,Corporativo
+2024-02-10,Mouse Inalámbrico,Periféricos,Sur,5,29990,0,156668,Diego Fernández,Online
+2024-02-11,Webcam HD,Periféricos,Norte,16,49990,14,719229,Sofía Torres,Online
+2024-02-12,Webcam HD,Periféricos,Oriente,2,49990,0,104619,Andrés Ramírez,Tienda Física
+2024-02-13,Webcam HD,Periféricos,Norte,1,49990,0,52350,Carlos López,Corporativo
+2024-02-13,Cargador 65W,Accesorios,Occidente,18,19990,0,377091,Sofía Torres,Mayorista
+2024-02-14,Cargador 65W,Accesorios,Norte,4,19990,0,83862,Diego Fernández,Tienda Física
+2024-02-15,Auriculares BT,Audio,Occidente,13,59990,0,818552,Andrés Ramírez,Tienda Física
+2024-02-15,Mouse Inalámbrico,Periféricos,Oriente,9,29990,0,283513,Andrés Ramírez,Mayorista
+2024-02-16,Mouse Inalámbrico,Periféricos,Oriente,8,29990,0,252204,Diego Fernández,Mayorista
+2024-02-17,Webcam HD,Periféricos,Norte,2,49990,0,105179,María Rodríguez,Online
+2024-02-18,Laptop Pro,Computadores,Sur,18,899990,0,17055170,Laura Sánchez,Online
+2024-02-18,Teclado Mecánico,Periféricos,Occidente,4,79990,0,337110,María Rodríguez,Online
+2024-02-19,SSD 1TB,Almacenamiento,Centro,9,89990,0,853969,María Rodríguez,Tienda Física
+2024-02-20,Cargador 65W,Accesorios,Norte,6,19990,0,126561,María Rodríguez,Tienda Física
+2024-02-21,Auriculares BT,Audio,Occidente,4,59990,7,235660,Diego Fernández,Tienda Física
+2024-02-21,Hub USB-C,Accesorios,Occidente,5,24990,0,132047,Carlos López,Mayorista
+2024-02-22,Cargador 65W,Accesorios,Occidente,6,19990,0,126849,María Rodríguez,Mayorista
+2024-02-23,Cargador 65W,Accesorios,Oriente,1,19990,0,21157,Diego Fernández,Tienda Física
+2024-02-24,Webcam HD,Periféricos,Occidente,19,49990,0,1006039,Sofía Torres,Mayorista
+2024-02-24,SSD 1TB,Almacenamiento,Occidente,7,89990,0,667726,Laura Sánchez,Online
+2024-02-25,Laptop Pro,Computadores,Occidente,16,899990,7,14206076,Sofía Torres,Corporativo
+2024-02-26,Laptop Pro,Computadores,Occidente,10,899990,20,7643435,María Rodríguez,Mayorista
+2024-02-26,RAM 16GB,Componentes,Centro,7,69990,0,520502,Laura Sánchez,Online
+2024-02-27,Teclado Mecánico,Periféricos,Centro,16,79990,0,1360726,Carlos López,Mayorista
+2024-02-28,RAM 16GB,Componentes,Occidente,5,69990,0,372347,Diego Fernández,Mayorista
+2024-02-29,Hub USB-C,Accesorios,Occidente,14,24990,22,290574,Sofía Torres,Online
+2024-02-29,Auriculares BT,Audio,Occidente,19,59990,0,1214582,Sofía Torres,Mayorista
+2024-03-01,Cargador 65W,Accesorios,Occidente,5,19990,18,87401,Carlos López,Online
+2024-03-02,Auriculares BT,Audio,Oriente,10,59990,10,576192,Diego Fernández,Corporativo
+2024-03-03,Teclado Mecánico,Periféricos,Centro,3,79990,0,256288,Sofía Torres,Tienda Física
+2024-03-03,SSD 1TB,Almacenamiento,Occidente,11,89990,0,1057994,María Rodríguez,Corporativo
+2024-03-04,Hub USB-C,Accesorios,Oriente,12,24990,0,320752,Diego Fernández,Corporativo
+2024-03-05,Monitor 27",Periféricos,Sur,16,349990,0,5994069,María Rodríguez,Tienda Física
+2024-03-05,Laptop Pro,Computadores,Occidente,14,899990,0,13496970,Pedro Martínez,Mayorista
+2024-03-06,Mouse Inalámbrico,Periféricos,Sur,4,29990,13,111879,Diego Fernández,Corporativo
+2024-03-07,RAM 16GB,Componentes,Centro,7,69990,0,525597,Diego Fernández,Mayorista
+2024-03-08,Cargador 65W,Accesorios,Oriente,15,19990,0,321919,Ana García,Corporativo
+2024-03-08,Monitor 27",Periféricos,Oriente,19,349990,6,6715883,Diego Fernández,Mayorista
+2024-03-09,Cargador 65W,Accesorios,Norte,18,19990,0,386878,Pedro Martínez,Mayorista
+2024-03-10,SSD 1TB,Almacenamiento,Centro,2,89990,7,180102,Sofía Torres,Mayorista
+2024-03-11,Webcam HD,Periféricos,Sur,1,49990,23,41449,Laura Sánchez,Online
+2024-03-11,Auriculares BT,Audio,Centro,4,59990,0,258581,Sofía Torres,Corporativo
+2024-03-12,Monitor 27",Periféricos,Oriente,3,349990,0,1132288,Andrés Ramírez,Online
+2024-03-13,Auriculares BT,Audio,Sur,11,59990,0,712153,Laura Sánchez,Tienda Física
+2024-03-14,Laptop Pro,Computadores,Sur,16,899990,0,15551827,Ana García,Mayorista
+2024-03-14,Webcam HD,Periféricos,Oriente,9,49990,0,486263,Laura Sánchez,Online
+2024-03-15,RAM 16GB,Componentes,Oriente,1,69990,0,75701,María Rodríguez,Online
+2024-03-16,SSD 1TB,Almacenamiento,Norte,11,89990,0,1071457,Sofía Torres,Corporativo
+2024-03-16,Monitor 27",Periféricos,Occidente,8,349990,0,3032873,Sofía Torres,Online
+2024-03-17,Mouse Inalámbrico,Periféricos,Norte,9,29990,18,239918,María Rodríguez,Online
+2024-03-18,Monitor 27",Periféricos,Norte,18,349990,0,6834045,Andrés Ramírez,Corporativo
+2024-03-19,Monitor 27",Periféricos,Oriente,19,349990,0,7219034,Pedro Martínez,Mayorista
+2024-03-19,RAM 16GB,Componentes,Oriente,8,69990,16,510970,Ana García,Corporativo
+2024-03-20,SSD 1TB,Almacenamiento,Norte,3,89990,0,293511,Laura Sánchez,Corporativo
+2024-03-21,Laptop Pro,Computadores,Oriente,15,899990,0,14687837,Ana García,Corporativo
+2024-03-22,Teclado Mecánico,Periféricos,Sur,7,79990,9,554783,María Rodríguez,Online
+2024-03-22,Monitor 27",Periféricos,Occidente,12,349990,0,4576189,María Rodríguez,Online
+2024-03-23,Webcam HD,Periféricos,Occidente,12,49990,0,654109,Ana García,Online
+2024-03-24,SSD 1TB,Almacenamiento,Occidente,15,89990,0,1472956,Laura Sánchez,Online
+2024-03-24,Mouse Inalámbrico,Periféricos,Sur,10,29990,0,327491,Pedro Martínez,Online
+2024-03-25,Laptop Pro,Computadores,Centro,8,899990,0,7868073,María Rodríguez,Online
+2024-03-26,Webcam HD,Periféricos,Sur,9,49990,0,492022,Laura Sánchez,Tienda Física
+2024-03-27,Cargador 65W,Accesorios,Sur,9,19990,0,196894,Ana García,Tienda Física
+2024-03-27,Teclado Mecánico,Periféricos,Centro,17,79990,18,1221214,María Rodríguez,Corporativo
+2024-03-28,Cargador 65W,Accesorios,Centro,14,19990,21,242314,Ana García,Online
+2024-03-29,Hub USB-C,Accesorios,Oriente,17,24990,13,405380,María Rodríguez,Corporativo
+2024-03-30,Teclado Mecánico,Periféricos,Occidente,4,79990,17,291486,Diego Fernández,Online
+2024-03-30,Laptop Pro,Computadores,Sur,14,899990,0,13839686,Diego Fernández,Mayorista
+2024-03-31,Monitor 27",Periféricos,Oriente,17,349990,0,6540053,Diego Fernández,Mayorista
+2024-04-01,Auriculares BT,Audio,Norte,18,59990,24,902730,Ana García,Online
+2024-04-01,Auriculares BT,Audio,Oriente,2,59990,0,132074,María Rodríguez,Mayorista
+2024-04-02,Monitor 27",Periféricos,Oriente,8,349990,0,3084392,Sofía Torres,Corporativo
+2024-04-03,RAM 16GB,Componentes,Centro,13,69990,0,1003041,Ana García,Mayorista
+2024-04-04,Mouse Inalámbrico,Periféricos,Norte,5,29990,12,145574,Sofía Torres,Corporativo
+2024-04-04,RAM 16GB,Componentes,Oriente,9,69990,0,695421,Andrés Ramírez,Tienda Física
+2024-04-05,Laptop Pro,Computadores,Occidente,20,899990,0,19886179,Laura Sánchez,Tienda Física
+2024-04-06,SSD 1TB,Almacenamiento,Sur,19,89990,0,1890366,Andrés Ramírez,Corporativo
+2024-04-07,RAM 16GB,Componentes,Sur,17,69990,0,1316428,Andrés Ramírez,Mayorista
+2024-04-07,Laptop Pro,Computadores,Norte,8,899990,0,7971751,María Rodríguez,Online
+2024-04-08,RAM 16GB,Componentes,Oriente,16,69990,5,1178744,Laura Sánchez,Mayorista
+2024-04-09,Teclado Mecánico,Periféricos,Occidente,10,79990,15,753890,Laura Sánchez,Online
+2024-04-10,RAM 16GB,Componentes,Norte,14,69990,8,1000272,Pedro Martínez,Mayorista
+2024-04-10,Laptop Pro,Computadores,Sur,10,899990,0,9993489,Diego Fernández,Tienda Física
+2024-04-11,Mouse Inalámbrico,Periféricos,Oriente,20,29990,0,666498,Ana García,Tienda Física
+2024-04-12,Cargador 65W,Accesorios,Norte,9,19990,0,200060,María Rodríguez,Mayorista
+2024-04-12,Hub USB-C,Accesorios,Sur,18,24990,0,500560,Sofía Torres,Tienda Física
+2024-04-13,Hub USB-C,Accesorios,Oriente,3,24990,0,83487,Andrés Ramírez,Tienda Física
+2024-04-14,RAM 16GB,Componentes,Sur,7,69990,0,545978,Sofía Torres,Mayorista
+2024-04-15,Webcam HD,Periféricos,Norte,4,49990,0,222995,Sofía Torres,Online
+2024-04-15,Cargador 65W,Accesorios,Sur,5,19990,0,111544,Laura Sánchez,Corporativo
+2024-04-16,Cargador 65W,Accesorios,Occidente,8,19990,5,169669,Laura Sánchez,Corporativo
+2024-04-17,Monitor 27",Periféricos,Norte,14,349990,12,4818954,Laura Sánchez,Tienda Física
+2024-04-18,Laptop Pro,Computadores,Sur,15,899990,9,13739391,María Rodríguez,Online
+2024-04-18,Auriculares BT,Audio,Norte,18,59990,0,1208535,Ana García,Corporativo
+2024-04-19,Auriculares BT,Audio,Oriente,18,59990,0,1209398,Andrés Ramírez,Online
+2024-04-20,Cargador 65W,Accesorios,Norte,2,19990,0,44810,María Rodríguez,Mayorista
+2024-04-20,Auriculares BT,Audio,Centro,7,59990,16,395635,Sofía Torres,Online
+2024-04-21,Cargador 65W,Accesorios,Centro,12,19990,0,269241,Andrés Ramírez,Corporativo
+2024-04-22,Teclado Mecánico,Periféricos,Norte,13,79990,9,1062864,Diego Fernández,Mayorista
+2024-04-23,Monitor 27",Periféricos,Occidente,15,349990,0,5900831,María Rodríguez,Online
+2024-04-23,Webcam HD,Periféricos,Sur,17,49990,0,955889,Pedro Martínez,Mayorista
+2024-04-24,SSD 1TB,Almacenamiento,Occidente,5,89990,0,506464,Sofía Torres,Mayorista
+2024-04-25,Cargador 65W,Accesorios,Oriente,17,19990,0,382785,Ana García,Mayorista
+2024-04-26,Monitor 27",Periféricos,Centro,10,349990,18,3234972,Pedro Martínez,Tienda Física
+2024-04-26,Webcam HD,Periféricos,Norte,14,49990,0,789442,Ana García,Tienda Física
+2024-04-27,Mouse Inalámbrico,Periféricos,Oriente,9,29990,0,304674,Carlos López,Mayorista
+2024-04-28,Webcam HD,Periféricos,Occidente,3,49990,0,169406,Laura Sánchez,Corporativo
+2024-04-28,Hub USB-C,Accesorios,Centro,2,24990,0,56497,Carlos López,Tienda Física
+2024-04-29,Teclado Mecánico,Periféricos,Sur,9,79990,0,814362,Diego Fernández,Online
+2024-04-30,Mouse Inalámbrico,Periféricos,Oriente,9,29990,15,259707,Ana García,Tienda Física
+2024-05-01,Hub USB-C,Accesorios,Sur,16,24990,0,452939,Diego Fernández,Online
+2024-05-01,Auriculares BT,Audio,Sur,2,59990,13,118328,Laura Sánchez,Corporativo
+2024-05-02,Mouse Inalámbrico,Periféricos,Occidente,8,29990,0,272165,Andrés Ramírez,Online
+2024-05-03,Cargador 65W,Accesorios,Centro,5,19990,0,113463,María Rodríguez,Tienda Física
+2024-05-04,Laptop Pro,Computadores,Centro,19,899990,7,18065607,Carlos López,Online
+2024-05-04,Monitor 27",Periféricos,Occidente,20,349990,0,7957373,Diego Fernández,Corporativo
+2024-05-05,Laptop Pro,Computadores,Occidente,4,899990,7,3808642,María Rodríguez,Corporativo
+2024-05-06,Mouse Inalámbrico,Periféricos,Occidente,3,29990,20,81937,Andrés Ramírez,Corporativo
+2024-05-07,Auriculares BT,Audio,Norte,4,59990,0,273362,Pedro Martínez,Online
+2024-05-07,Cargador 65W,Accesorios,Oriente,13,19990,0,296252,Sofía Torres,Corporativo
+2024-05-08,Hub USB-C,Accesorios,Norte,1,24990,0,28509,Laura Sánchez,Online
+2024-05-09,Hub USB-C,Accesorios,Sur,18,24990,0,513515,Diego Fernández,Corporativo
+2024-05-09,Mouse Inalámbrico,Periféricos,Sur,12,29990,0,411127,Sofía Torres,Online
+2024-05-10,Laptop Pro,Computadores,Centro,15,899990,0,15433029,Pedro Martínez,Tienda Física
+2024-05-11,Monitor 27",Periféricos,Occidente,19,349990,0,7607383,Andrés Ramírez,Corporativo
+2024-05-12,Hub USB-C,Accesorios,Sur,3,24990,0,85826,Sofía Torres,Online
+2024-05-12,Auriculares BT,Audio,Norte,6,59990,0,412347,Diego Fernández,Mayorista
+2024-05-13,Monitor 27",Periféricos,Oriente,2,349990,9,730236,Ana García,Corporativo
+2024-05-14,Cargador 65W,Accesorios,Norte,16,19990,0,366920,Laura Sánchez,Online
+2024-05-15,Hub USB-C,Accesorios,Oriente,1,24990,20,22951,Laura Sánchez,Corporativo
+2024-05-15,Cargador 65W,Accesorios,Sur,19,19990,0,436326,Laura Sánchez,Corporativo
+2024-05-16,Cargador 65W,Accesorios,Norte,8,19990,0,183844,Laura Sánchez,Online
+2024-05-17,Monitor 27",Periféricos,Centro,14,349990,23,4340335,Pedro Martínez,Corporativo
+2024-05-17,SSD 1TB,Almacenamiento,Centro,11,89990,0,1139561,Ana García,Tienda Física
+2024-05-18,Cargador 65W,Accesorios,Norte,2,19990,0,46057,Pedro Martínez,Online
+2024-05-19,Teclado Mecánico,Periféricos,Centro,9,79990,0,829912,Andrés Ramírez,Online
+2024-05-20,SSD 1TB,Almacenamiento,Centro,10,89990,0,1038125,María Rodríguez,Online
+2024-05-20,Monitor 27",Periféricos,Occidente,5,349990,0,2020142,Carlos López,Online
+2024-05-21,Auriculares BT,Audio,Centro,13,59990,0,900906,Sofía Torres,Mayorista
+2024-05-22,Webcam HD,Periféricos,Sur,5,49990,0,288942,Carlos López,Corporativo
+2024-05-23,Mouse Inalámbrico,Periféricos,Norte,9,29990,0,312232,Pedro Martínez,Mayorista
+2024-05-23,Laptop Pro,Computadores,Centro,16,899990,0,16669255,Sofía Torres,Tienda Física
+2024-05-24,Laptop Pro,Computadores,Norte,18,899990,0,18765871,Laura Sánchez,Online
+2024-05-25,Webcam HD,Periféricos,Norte,1,49990,21,45779,Diego Fernández,Mayorista
+2024-05-26,Auriculares BT,Audio,Oriente,2,59990,0,139177,Laura Sánchez,Corporativo
+2024-05-26,Auriculares BT,Audio,Occidente,7,59990,0,487455,María Rodríguez,Tienda Física
+2024-05-27,Hub USB-C,Accesorios,Norte,4,24990,8,106824,Diego Fernández,Tienda Física
+2024-05-28,Laptop Pro,Computadores,Oriente,16,899990,20,13390699,Carlos López,Mayorista
+2024-05-28,Auriculares BT,Audio,Centro,7,59990,0,488463,María Rodríguez,Corporativo
+2024-05-29,Mouse Inalámbrico,Periféricos,Sur,2,29990,23,53759,Carlos López,Tienda Física
+2024-05-30,Auriculares BT,Audio,Occidente,16,59990,0,1118022,Sofía Torres,Tienda Física
+2024-05-31,SSD 1TB,Almacenamiento,Centro,7,89990,0,734246,Laura Sánchez,Online
+2024-05-31,Auriculares BT,Audio,Oriente,1,59990,0,69972,Pedro Martínez,Tienda Física
+2024-06-01,RAM 16GB,Componentes,Occidente,13,69990,6,998280,Pedro Martínez,Mayorista
+2024-06-02,Hub USB-C,Accesorios,Oriente,16,24990,0,467013,Andrés Ramírez,Corporativo
+2024-06-03,Hub USB-C,Accesorios,Sur,20,24990,16,490700,Pedro Martínez,Tienda Física
+2024-06-03,Teclado Mecánico,Periféricos,Centro,10,79990,5,888785,Pedro Martínez,Tienda Física
+2024-06-04,Mouse Inalámbrico,Periféricos,Centro,10,29990,0,351003,Ana García,Corporativo
+2024-06-05,Monitor 27",Periféricos,Oriente,10,349990,12,3607193,Pedro Martínez,Mayorista
+2024-06-05,Mouse Inalámbrico,Periféricos,Norte,15,29990,12,463957,Diego Fernández,Tienda Física
+2024-06-06,Webcam HD,Periféricos,Norte,12,49990,0,703539,Laura Sánchez,Corporativo
+2024-06-07,Webcam HD,Periféricos,Sur,10,49990,0,586683,Sofía Torres,Online
+2024-06-08,Hub USB-C,Accesorios,Norte,10,24990,0,293483,Pedro Martínez,Online
+2024-06-08,Monitor 27",Periféricos,Centro,7,349990,0,2879158,Sofía Torres,Online
+2024-06-09,SSD 1TB,Almacenamiento,Norte,7,89990,22,577822,Carlos López,Mayorista
+2024-06-10,Webcam HD,Periféricos,Sur,9,49990,0,529454,Diego Fernández,Corporativo
+2024-06-11,Monitor 27",Periféricos,Sur,4,349990,0,1648593,Sofía Torres,Mayorista
+2024-06-11,Hub USB-C,Accesorios,Norte,7,24990,0,206138,Diego Fernández,Online
+2024-06-12,Cargador 65W,Accesorios,Occidente,12,19990,13,246094,Andrés Ramírez,Online
+2024-06-13,Laptop Pro,Computadores,Norte,5,899990,21,4194853,Laura Sánchez,Mayorista
+2024-06-13,Auriculares BT,Audio,Oriente,18,59990,0,1275051,Pedro Martínez,Corporativo
+2024-06-14,Monitor 27",Periféricos,Centro,2,349990,0,827096,Ana García,Tienda Física
+2024-06-15,Cargador 65W,Accesorios,Centro,10,19990,0,236362,Andrés Ramírez,Tienda Física
+2024-06-16,Laptop Pro,Computadores,Occidente,15,899990,0,15973023,Sofía Torres,Mayorista
+2024-06-16,Auriculares BT,Audio,Centro,2,59990,0,142056,Ana García,Corporativo
+2024-06-17,Hub USB-C,Accesorios,Occidente,16,24990,22,369510,Diego Fernández,Tienda Física
+2024-06-18,RAM 16GB,Componentes,Oriente,1,69990,0,82980,Pedro Martínez,Corporativo
+2024-06-19,Mouse Inalámbrico,Periféricos,Oriente,17,29990,0,604862,Carlos López,Mayorista
+2024-06-19,Cargador 65W,Accesorios,Occidente,16,19990,0,379714,Ana García,Corporativo
+2024-06-20,Hub USB-C,Accesorios,Occidente,15,24990,24,338445,Sofía Torres,Tienda Física
+2024-06-21,Mouse Inalámbrico,Periféricos,Centro,12,29990,0,427825,Diego Fernández,Online
+2024-06-22,Cargador 65W,Accesorios,Centro,2,19990,0,47560,Carlos López,Online
+2024-06-22,Teclado Mecánico,Periféricos,Sur,6,79990,0,571321,Andrés Ramírez,Tienda Física
+2024-06-23,Laptop Pro,Computadores,Centro,6,899990,0,6432409,Laura Sánchez,Online
+2024-06-24,Teclado Mecánico,Periféricos,Occidente,2,79990,0,190696,Carlos López,Corporativo
+2024-06-24,Mouse Inalámbrico,Periféricos,Sur,5,29990,0,178860,Andrés Ramírez,Online
+2024-06-25,Teclado Mecánico,Periféricos,Norte,18,79990,0,1718569,Andrés Ramírez,Tienda Física
+2024-06-26,Cargador 65W,Accesorios,Sur,5,19990,10,107442,Sofía Torres,Corporativo
+2024-06-27,Auriculares BT,Audio,Centro,9,59990,0,645300,Andrés Ramírez,Tienda Física
+2024-06-27,Monitor 27",Periféricos,Norte,19,349990,22,6203475,Ana García,Tienda Física
+2024-06-28,Webcam HD,Periféricos,Occidente,18,49990,5,1023059,María Rodríguez,Online
+2024-06-29,RAM 16GB,Componentes,Occidente,16,69990,0,1341120,Andrés Ramírez,Online
+2024-06-30,Cargador 65W,Accesorios,Centro,5,19990,0,119780,María Rodríguez,Online
+2024-06-30,Auriculares BT,Audio,Occidente,6,59990,16,362578,Diego Fernández,Corporativo
+2024-07-01,Laptop Pro,Computadores,Norte,13,899990,0,14039844,Carlos López,Mayorista
+2024-07-02,Hub USB-C,Accesorios,Sur,5,24990,7,139537,Laura Sánchez,Online
+2024-07-02,Auriculares BT,Audio,Oriente,9,59990,0,648756,Diego Fernández,Mayorista
+2024-07-03,Auriculares BT,Audio,Sur,2,59990,0,144264,Sofía Torres,Mayorista
+2024-07-04,Monitor 27",Periféricos,Norte,13,349990,0,5474404,Andrés Ramírez,Corporativo
+2024-07-05,Auriculares BT,Audio,Oriente,17,59990,0,1227875,Andrés Ramírez,Tienda Física
+2024-07-05,Cargador 65W,Accesorios,Oriente,13,19990,19,253604,Laura Sánchez,Mayorista
+2024-07-06,Hub USB-C,Accesorios,Sur,18,24990,0,542303,Ana García,Online
+2024-07-07,Cargador 65W,Accesorios,Norte,16,19990,0,385855,Ana García,Online
+2024-07-08,Teclado Mecánico,Periféricos,Sur,7,79990,0,675947,Andrés Ramírez,Online
+2024-07-08,Cargador 65W,Accesorios,Norte,8,19990,23,148751,Carlos López,Online
+2024-07-09,Teclado Mecánico,Periféricos,Occidente,2,79990,0,193384,Ana García,Tienda Física
+2024-07-10,Mouse Inalámbrico,Periféricos,Oriente,1,29990,0,36276,Pedro Martínez,Mayorista
+2024-07-10,SSD 1TB,Almacenamiento,Oriente,7,89990,0,762467,Andrés Ramírez,Online
+2024-07-11,SSD 1TB,Almacenamiento,Oriente,4,89990,0,435984,Carlos López,Tienda Física
+2024-07-12,Mouse Inalámbrico,Periféricos,Sur,13,29990,21,373293,Sofía Torres,Tienda Física
+2024-07-13,Laptop Pro,Computadores,Centro,14,899990,22,11919266,Diego Fernández,Mayorista
+2024-07-13,Laptop Pro,Computadores,Occidente,12,899990,0,13106734,Diego Fernández,Tienda Física
+2024-07-14,Monitor 27",Periféricos,Occidente,11,349990,0,4675306,Pedro Martínez,Online
+2024-07-15,SSD 1TB,Almacenamiento,Sur,4,89990,0,437423,Andrés Ramírez,Mayorista
+2024-07-16,SSD 1TB,Almacenamiento,Norte,16,89990,0,1750845,Carlos López,Corporativo
+2024-07-16,Teclado Mecánico,Periféricos,Occidente,8,79990,0,778655,Andrés Ramírez,Mayorista
+2024-07-17,Laptop Pro,Computadores,Centro,17,899990,0,18629073,Ana García,Tienda Física
+2024-07-18,Mouse Inalámbrico,Periféricos,Norte,1,29990,17,30328,Sofía Torres,Tienda Física
+2024-07-19,SSD 1TB,Almacenamiento,Oriente,6,89990,7,612214,Laura Sánchez,Tienda Física
+2024-07-19,Webcam HD,Periféricos,Occidente,17,49990,0,1036793,Ana García,Mayorista
+2024-07-20,Monitor 27",Periféricos,Centro,10,349990,0,4272678,María Rodríguez,Online
+2024-07-21,Teclado Mecánico,Periféricos,Sur,11,79990,0,1074874,Ana García,Tienda Física
+2024-07-21,Laptop Pro,Computadores,Centro,5,899990,0,5500739,Carlos López,Mayorista
+2024-07-22,Teclado Mecánico,Periféricos,Occidente,6,79990,21,463779,Sofía Torres,Mayorista
+2024-07-23,Auriculares BT,Audio,Oriente,1,59990,0,73428,Carlos López,Corporativo
+2024-07-24,Hub USB-C,Accesorios,Norte,5,24990,0,153039,Ana García,Online
+2024-07-24,SSD 1TB,Almacenamiento,Norte,19,89990,0,2095543,Ana García,Tienda Física
+2024-07-25,SSD 1TB,Almacenamiento,Occidente,4,89990,0,441455,María Rodríguez,Corporativo
+2024-07-26,Teclado Mecánico,Periféricos,Centro,7,79990,0,687146,Sofía Torres,Tienda Física
+2024-07-27,Mouse Inalámbrico,Periféricos,Oriente,15,29990,0,552416,Ana García,Corporativo
+2024-07-27,Mouse Inalámbrico,Periféricos,Norte,1,29990,15,31324,María Rodríguez,Tienda Física
+2024-07-28,Laptop Pro,Computadores,Sur,16,899990,10,15935439,Pedro Martínez,Tienda Física
+2024-07-29,Cargador 65W,Accesorios,Sur,6,19990,8,135768,Andrés Ramírez,Corporativo
+2024-07-29,Cargador 65W,Accesorios,Occidente,6,19990,0,147670,María Rodríguez,Tienda Física
+2024-07-30,Webcam HD,Periféricos,Centro,2,49990,18,101004,Laura Sánchez,Corporativo
+2024-07-31,Hub USB-C,Accesorios,Centro,20,24990,0,616153,Andrés Ramírez,Corporativo
+2024-08-01,Teclado Mecánico,Periféricos,Centro,17,79990,15,1425863,Carlos López,Tienda Física
+2024-08-01,Teclado Mecánico,Periféricos,Sur,11,79990,5,1031829,Laura Sánchez,Corporativo
+2024-08-02,Teclado Mecánico,Periféricos,Centro,2,79990,0,197607,Laura Sánchez,Mayorista
+2024-08-03,Mouse Inalámbrico,Periféricos,Centro,17,29990,8,579738,Laura Sánchez,Mayorista
+2024-08-04,Teclado Mecánico,Periféricos,Sur,4,79990,0,395727,Diego Fernández,Corporativo
+2024-08-04,Mouse Inalámbrico,Periféricos,Oriente,5,29990,23,142895,Pedro Martínez,Mayorista
+2024-08-05,Laptop Pro,Computadores,Centro,12,899990,0,13374571,Laura Sánchez,Corporativo
+2024-08-06,Laptop Pro,Computadores,Norte,8,899990,14,7673041,Sofía Torres,Online
+2024-08-07,Monitor 27",Periféricos,Centro,6,349990,20,2083140,María Rodríguez,Mayorista
+2024-08-07,Mouse Inalámbrico,Periféricos,Sur,3,29990,0,111635,Andrés Ramírez,Mayorista
+2024-08-08,Webcam HD,Periféricos,Centro,14,49990,0,868946,María Rodríguez,Mayorista
+2024-08-09,Cargador 65W,Accesorios,Occidente,20,19990,0,496712,Andrés Ramírez,Corporativo
+2024-08-09,Auriculares BT,Audio,Norte,10,59990,5,708506,María Rodríguez,Corporativo
+2024-08-10,Monitor 27",Periféricos,Oriente,20,349990,10,7836976,Ana García,Mayorista
+2024-08-11,Auriculares BT,Audio,Occidente,18,59990,0,1344160,Sofía Torres,Mayorista
+2024-08-12,Laptop Pro,Computadores,Centro,14,899990,0,15694386,Pedro Martínez,Corporativo
+2024-08-12,Mouse Inalámbrico,Periféricos,Sur,1,29990,0,37380,María Rodríguez,Corporativo
+2024-08-13,Cargador 65W,Accesorios,Sur,14,19990,0,349041,Carlos López,Online
+2024-08-14,Laptop Pro,Computadores,Norte,15,899990,19,13646728,María Rodríguez,Mayorista
+2024-08-15,Cargador 65W,Accesorios,Centro,2,19990,24,37945,Andrés Ramírez,Tienda Física
+2024-08-15,Hub USB-C,Accesorios,Occidente,13,24990,8,373481,Andrés Ramírez,Online
+2024-08-16,Teclado Mecánico,Periféricos,Centro,10,79990,0,1000195,Laura Sánchez,Tienda Física
+2024-08-17,Webcam HD,Periféricos,Occidente,12,49990,0,750570,Diego Fernández,Corporativo
+2024-08-17,RAM 16GB,Componentes,Norte,9,69990,21,623031,Sofía Torres,Mayorista
+2024-08-18,Monitor 27",Periféricos,Norte,11,349990,0,4823142,Pedro Martínez,Online
+2024-08-19,Laptop Pro,Computadores,Oriente,1,899990,20,902582,Ana García,Online
+2024-08-20,Monitor 27",Periféricos,Centro,17,349990,0,7463467,María Rodríguez,Corporativo
+2024-08-20,Hub USB-C,Accesorios,Norte,11,24990,13,300186,Carlos López,Mayorista
+2024-08-21,RAM 16GB,Componentes,Occidente,13,69990,0,1142797,Laura Sánchez,Tienda Física
+2024-08-22,Monitor 27",Periféricos,Sur,15,349990,0,6598011,Pedro Martínez,Online
+2024-08-23,RAM 16GB,Componentes,Sur,10,69990,0,880194,Andrés Ramírez,Mayorista
+2024-08-23,Hub USB-C,Accesorios,Oriente,10,24990,0,314474,Laura Sánchez,Mayorista
+2024-08-24,Hub USB-C,Accesorios,Norte,11,24990,0,346141,Andrés Ramírez,Corporativo
+2024-08-25,RAM 16GB,Componentes,Norte,13,69990,0,1146436,Diego Fernández,Online
+2024-08-25,Hub USB-C,Accesorios,Oriente,2,24990,0,63015,Sofía Torres,Corporativo
+2024-08-26,Mouse Inalámbrico,Periféricos,Occidente,5,29990,0,189177,Ana García,Online
+2024-08-27,Laptop Pro,Computadores,Centro,3,899990,0,3408442,María Rodríguez,Mayorista
+2024-08-28,Hub USB-C,Accesorios,Oriente,16,24990,0,505078,Pedro Martínez,Online
+2024-08-28,SSD 1TB,Almacenamiento,Centro,15,89990,0,1706210,Laura Sánchez,Corporativo
+2024-08-29,SSD 1TB,Almacenamiento,Norte,5,89990,0,569097,Carlos López,Corporativo
+2024-08-30,Laptop Pro,Computadores,Oriente,17,899990,0,19363465,Pedro Martínez,Mayorista
+2024-08-31,Teclado Mecánico,Periféricos,Occidente,1,79990,0,101299,Ana García,Mayorista
+2024-08-31,Mouse Inalámbrico,Periféricos,Centro,19,29990,0,722063,María Rodríguez,Mayorista
+2024-09-01,Hub USB-C,Accesorios,Norte,2,24990,0,63375,Ana García,Mayorista
+2024-09-02,Mouse Inalámbrico,Periféricos,Oriente,9,29990,8,315065,Sofía Torres,Corporativo
+2024-09-03,Mouse Inalámbrico,Periféricos,Centro,11,29990,7,389510,Carlos López,Mayorista
+2024-09-03,Mouse Inalámbrico,Periféricos,Sur,6,29990,0,228596,María Rodríguez,Corporativo
+2024-09-04,Teclado Mecánico,Periféricos,Oriente,5,79990,0,508416,Andrés Ramírez,Mayorista
+2024-09-05,Webcam HD,Periféricos,Occidente,4,49990,0,254349,Laura Sánchez,Online
+2024-09-05,Cargador 65W,Accesorios,Occidente,8,19990,10,183192,Sofía Torres,Corporativo
+2024-09-06,Cargador 65W,Accesorios,Centro,7,19990,0,178215,Pedro Martínez,Tienda Física
+2024-09-07,Laptop Pro,Computadores,Norte,5,899990,0,5734736,Carlos López,Mayorista
+2024-09-08,Teclado Mecánico,Periféricos,Sur,2,79990,0,204006,Sofía Torres,Corporativo
+2024-09-08,Teclado Mecánico,Periféricos,Oriente,16,79990,0,1633076,Diego Fernández,Tienda Física
+2024-09-09,RAM 16GB,Componentes,Oriente,19,69990,0,1697901,Diego Fernández,Mayorista
+2024-09-10,Hub USB-C,Accesorios,Sur,11,24990,0,351199,Pedro Martínez,Tienda Física
+2024-09-11,Mouse Inalámbrico,Periféricos,Centro,1,29990,0,38339,Sofía Torres,Corporativo
+2024-09-11,Teclado Mecánico,Periféricos,Oriente,14,79990,0,1432525,Sofía Torres,Corporativo
+2024-09-12,Laptop Pro,Computadores,Sur,14,899990,12,14192482,Laura Sánchez,Online
+2024-09-13,Auriculares BT,Audio,Occidente,19,59990,0,1459869,Carlos López,Tienda Física
+2024-09-13,Laptop Pro,Computadores,Centro,5,899990,0,5767136,Andrés Ramírez,Tienda Física
+2024-09-14,Mouse Inalámbrico,Periféricos,Norte,6,29990,8,212295,Andrés Ramírez,Corporativo
+2024-09-15,SSD 1TB,Almacenamiento,Occidente,18,89990,0,2078553,Andrés Ramírez,Corporativo
+2024-09-16,Teclado Mecánico,Periféricos,Oriente,18,79990,0,1848729,Pedro Martínez,Corporativo
+2024-09-16,Teclado Mecánico,Periféricos,Sur,17,79990,8,1607341,Carlos López,Corporativo
+2024-09-17,Webcam HD,Periféricos,Sur,18,49990,0,1156809,Diego Fernández,Tienda Física
+2024-09-18,Auriculares BT,Audio,Occidente,12,59990,0,926054,Sofía Torres,Mayorista
+2024-09-19,Laptop Pro,Computadores,Occidente,10,899990,9,10542051,Ana García,Mayorista
+2024-09-19,Cargador 65W,Accesorios,Norte,13,19990,0,334713,Laura Sánchez,Corporativo
+2024-09-20,Cargador 65W,Accesorios,Centro,10,19990,24,195800,Sofía Torres,Mayorista
+2024-09-21,Webcam HD,Periféricos,Norte,8,49990,14,443534,Ana García,Online
+2024-09-21,RAM 16GB,Componentes,Occidente,1,69990,11,80380,Sofía Torres,Mayorista
+2024-09-22,Hub USB-C,Accesorios,Centro,6,24990,0,193603,María Rodríguez,Corporativo
+2024-09-23,Hub USB-C,Accesorios,Norte,13,24990,0,419732,Diego Fernández,Tienda Física
+2024-09-24,Hub USB-C,Accesorios,Norte,20,24990,0,646141,Ana García,Tienda Física
+2024-09-24,RAM 16GB,Componentes,Sur,6,69990,0,543234,Sofía Torres,Mayorista
+2024-09-25,Monitor 27",Periféricos,Centro,19,349990,0,8607514,Laura Sánchez,Mayorista
+2024-09-26,Mouse Inalámbrico,Periféricos,Norte,8,29990,10,279670,Pedro Martínez,Online
+2024-09-27,Laptop Pro,Computadores,Norte,2,899990,0,2332774,María Rodríguez,Corporativo
+2024-09-27,Cargador 65W,Accesorios,Oriente,15,19990,20,311076,Andrés Ramírez,Corporativo
+2024-09-28,Cargador 65W,Accesorios,Norte,9,19990,0,233451,Laura Sánchez,Tienda Física
+2024-09-29,Monitor 27",Periféricos,Occidente,12,349990,11,4853281,Laura Sánchez,Mayorista
+2024-09-30,Auriculares BT,Audio,Occidente,11,59990,0,857329,Sofía Torres,Tienda Física
+2024-09-30,Mouse Inalámbrico,Periféricos,Occidente,17,29990,0,662779,Pedro Martínez,Corporativo
+2024-10-01,Cargador 65W,Accesorios,Sur,6,19990,20,124814,Pedro Martínez,Corporativo
+2024-10-02,SSD 1TB,Almacenamiento,Norte,3,89990,0,351393,Diego Fernández,Tienda Física
+2024-10-02,RAM 16GB,Componentes,Oriente,11,69990,0,1002705,Laura Sánchez,Corporativo
+2024-10-03,RAM 16GB,Componentes,Occidente,15,69990,21,1080850,María Rodríguez,Mayorista
+2024-10-04,RAM 16GB,Componentes,Norte,13,69990,0,1186470,Andrés Ramírez,Mayorista
+2024-10-05,Auriculares BT,Audio,Occidente,4,59990,20,250480,Laura Sánchez,Tienda Física
+2024-10-05,Mouse Inalámbrico,Periféricos,Norte,7,29990,0,274085,Carlos López,Mayorista
+2024-10-06,Mouse Inalámbrico,Periféricos,Centro,7,29990,0,274253,Diego Fernández,Online
+2024-10-07,Monitor 27",Periféricos,Norte,6,349990,0,2745042,Carlos López,Tienda Física
+2024-10-08,Hub USB-C,Accesorios,Sur,20,24990,0,653738,Carlos López,Tienda Física
+2024-10-08,Hub USB-C,Accesorios,Oriente,14,24990,0,457897,Sofía Torres,Tienda Física
+2024-10-09,Mouse Inalámbrico,Periféricos,Norte,12,29990,7,438308,María Rodríguez,Corporativo
+2024-10-10,Webcam HD,Periféricos,Sur,5,49990,0,327534,Carlos López,Online
+2024-10-10,Hub USB-C,Accesorios,Norte,3,24990,0,98301,Pedro Martínez,Tienda Física
+2024-10-11,Cargador 65W,Accesorios,Norte,13,19990,0,340949,Laura Sánchez,Corporativo
+2024-10-12,Webcam HD,Periféricos,Occidente,2,49990,0,131254,Carlos López,Mayorista
+2024-10-13,Auriculares BT,Audio,Oriente,1,59990,17,65406,Carlos López,Corporativo
+2024-10-13,Webcam HD,Periféricos,Centro,18,49990,0,1182723,María Rodríguez,Online
+2024-10-14,Teclado Mecánico,Periféricos,Oriente,1,79990,0,105203,Laura Sánchez,Mayorista
+2024-10-15,Auriculares BT,Audio,Oriente,17,59990,0,1342096,Andrés Ramírez,Tienda Física
+2024-10-16,Cargador 65W,Accesorios,Sur,13,19990,13,297711,Andrés Ramírez,Tienda Física
+2024-10-16,Teclado Mecánico,Periféricos,Centro,4,79990,0,421579,Sofía Torres,Mayorista
+2024-10-17,Teclado Mecánico,Periféricos,Oriente,5,79990,0,527294,Pedro Martínez,Mayorista
+2024-10-18,Mouse Inalámbrico,Periféricos,Sur,16,29990,0,633005,Pedro Martínez,Corporativo
+2024-10-19,Mouse Inalámbrico,Periféricos,Sur,18,29990,0,712562,Carlos López,Online
+2024-10-19,Cargador 65W,Accesorios,Oriente,18,19990,0,475250,María Rodríguez,Mayorista
+2024-10-20,Monitor 27",Periféricos,Norte,4,349990,0,1850187,Laura Sánchez,Mayorista
+2024-10-21,Auriculares BT,Audio,Norte,9,59990,0,713977,Carlos López,Tienda Física
+2024-10-21,Cargador 65W,Accesorios,Oriente,12,19990,0,317409,Andrés Ramírez,Corporativo
+2024-10-22,Teclado Mecánico,Periféricos,Sur,6,79990,0,635441,Carlos López,Tienda Física
+2024-10-23,RAM 16GB,Componentes,Centro,13,69990,0,1205396,Diego Fernández,Mayorista
+2024-10-24,RAM 16GB,Componentes,Centro,13,69990,0,1206124,Pedro Martínez,Online
+2024-10-24,Monitor 27",Periféricos,Oriente,11,349990,0,5106494,Pedro Martínez,Mayorista
+2024-10-25,Monitor 27",Periféricos,Oriente,5,349990,23,1788351,María Rodríguez,Corporativo
+2024-10-26,Cargador 65W,Accesorios,Occidente,10,19990,0,265467,Diego Fernández,Mayorista
+2024-10-27,Cargador 65W,Accesorios,Oriente,15,19990,0,398441,Sofía Torres,Tienda Física
+2024-10-27,Cargador 65W,Accesorios,Occidente,13,19990,0,345523,Diego Fernández,Corporativo
+2024-10-28,Webcam HD,Periféricos,Oriente,1,49990,0,66507,Pedro Martínez,Tienda Física
+2024-10-29,Cargador 65W,Accesorios,Sur,2,19990,0,53221,Ana García,Tienda Física
+2024-10-29,Monitor 27",Periféricos,Oriente,12,349990,0,5594240,Ana García,Online
+2024-10-30,Monitor 27",Periféricos,Oriente,8,349990,0,3731733,Sofía Torres,Tienda Física
+2024-10-31,Mouse Inalámbrico,Periféricos,Centro,6,29990,0,239968,Carlos López,Mayorista
+2024-11-01,Auriculares BT,Audio,Norte,14,59990,0,1120709,María Rodríguez,Corporativo
+2024-11-01,Teclado Mecánico,Periféricos,Sur,13,79990,0,1388434,María Rodríguez,Corporativo
+2024-11-02,Mouse Inalámbrico,Periféricos,Occidente,4,29990,23,123405,Ana García,Tienda Física
+2024-11-03,Mouse Inalámbrico,Periféricos,Oriente,5,29990,0,200453,Laura Sánchez,Online
+2024-11-04,Webcam HD,Periféricos,Sur,10,49990,0,668666,Carlos López,Tienda Física
+2024-11-04,Laptop Pro,Computadores,Norte,9,899990,0,10840920,Andrés Ramírez,Tienda Física
+2024-11-05,Monitor 27",Periféricos,Sur,19,349990,16,7480557,Laura Sánchez,Online
+2024-11-06,Laptop Pro,Computadores,Sur,4,899990,0,4823946,Diego Fernández,Tienda Física
+2024-11-06,Teclado Mecánico,Periféricos,Oriente,2,79990,0,214501,Laura Sánchez,Corporativo
+2024-11-07,Webcam HD,Periféricos,Occidente,14,49990,20,751146,Andrés Ramírez,Tienda Física
+2024-11-08,SSD 1TB,Almacenamiento,Centro,1,89990,0,120803,Pedro Martínez,Corporativo
+2024-11-09,Monitor 27",Periféricos,Occidente,4,349990,0,1880426,Andrés Ramírez,Corporativo
+2024-11-09,Webcam HD,Periféricos,Occidente,10,49990,0,671866,Laura Sánchez,Online
+2024-11-10,Mouse Inalámbrico,Periféricos,Oriente,9,29990,0,362975,Laura Sánchez,Mayorista
+2024-11-11,Mouse Inalámbrico,Periféricos,Oriente,18,29990,0,726382,Pedro Martínez,Tienda Física
+2024-11-12,Hub USB-C,Accesorios,Norte,1,24990,0,33647,Diego Fernández,Online
+2024-11-12,SSD 1TB,Almacenamiento,Sur,13,89990,0,1576049,Diego Fernández,Online
+2024-11-13,Mouse Inalámbrico,Periféricos,Occidente,7,29990,19,229218,Andrés Ramírez,Online
+2024-11-14,Laptop Pro,Computadores,Oriente,19,899990,0,23064224,Ana García,Corporativo
+2024-11-15,Mouse Inalámbrico,Periféricos,Centro,7,29990,0,283322,Carlos López,Corporativo
+2024-11-15,Auriculares BT,Audio,Oriente,12,59990,0,972126,Pedro Martínez,Online
+2024-11-16,Webcam HD,Periféricos,Centro,19,49990,0,1283383,Carlos López,Tienda Física
+2024-11-17,Hub USB-C,Accesorios,Norte,6,24990,0,202719,Ana García,Mayorista
+2024-11-17,Hub USB-C,Accesorios,Centro,16,24990,0,540904,Carlos López,Tienda Física
+2024-11-18,SSD 1TB,Almacenamiento,Sur,4,89990,9,443390,Laura Sánchez,Corporativo
+2024-11-19,Monitor 27",Periféricos,Centro,16,349990,0,7584423,Andrés Ramírez,Tienda Física
+2024-11-20,RAM 16GB,Componentes,Occidente,11,69990,11,928586,Laura Sánchez,Tienda Física
+2024-11-20,Webcam HD,Periféricos,Occidente,19,49990,0,1287942,Sofía Torres,Online
+2024-11-21,Auriculares BT,Audio,Oriente,5,59990,0,406972,Pedro Martínez,Corporativo
+2024-11-22,SSD 1TB,Almacenamiento,Occidente,3,89990,10,329860,Sofía Torres,Tienda Física
+2024-11-23,Teclado Mecánico,Periféricos,Norte,9,79990,0,977926,Pedro Martínez,Corporativo
+2024-11-23,Monitor 27",Periféricos,Sur,19,349990,0,9038422,Sofía Torres,Corporativo
+2024-11-24,Mouse Inalámbrico,Periféricos,Centro,18,29990,0,734155,Ana García,Online
+2024-11-25,Monitor 27",Periféricos,Sur,16,349990,0,7620262,Andrés Ramírez,Corporativo
+2024-11-25,Cargador 65W,Accesorios,Norte,6,19990,0,163310,Carlos López,Tienda Física
+2024-11-26,Webcam HD,Periféricos,Norte,19,49990,8,1190499,Pedro Martínez,Online
+2024-11-27,SSD 1TB,Almacenamiento,Centro,9,89990,0,1104069,Pedro Martínez,Tienda Física
+2024-11-28,Webcam HD,Periféricos,Sur,18,49990,24,932789,Diego Fernández,Tienda Física
+2024-11-28,RAM 16GB,Componentes,Norte,17,69990,0,1623880,María Rodríguez,Mayorista
+2024-11-29,Laptop Pro,Computadores,Norte,5,899990,0,6145132,Carlos López,Online
+2024-11-30,Cargador 65W,Accesorios,Oriente,3,19990,0,81943,Sofía Torres,Corporativo
+2024-12-01,RAM 16GB,Componentes,Oriente,5,69990,0,478452,Pedro Martínez,Mayorista
+2024-12-01,Auriculares BT,Audio,Norte,15,59990,0,1230995,Andrés Ramírez,Online
+2024-12-02,RAM 16GB,Componentes,Sur,8,69990,11,682112,Ana García,Mayorista
+2024-12-03,Monitor 27",Periféricos,Sur,6,349990,0,2876078,Pedro Martínez,Tienda Física
+2024-12-03,Hub USB-C,Accesorios,Oriente,18,24990,0,616433,Laura Sánchez,Online
+2024-12-04,Monitor 27",Periféricos,Centro,12,349990,0,5758875,Laura Sánchez,Tienda Física
+2024-12-05,Teclado Mecánico,Periféricos,Occidente,14,79990,17,1275252,Laura Sánchez,Mayorista
+2024-12-06,Mouse Inalámbrico,Periféricos,Oriente,6,29990,12,217379,María Rodríguez,Tienda Física
+2024-12-06,Mouse Inalámbrico,Periféricos,Sur,19,29990,0,782691,Pedro Martínez,Corporativo
+2024-12-07,Monitor 27",Periféricos,Norte,12,349990,13,5021914,Diego Fernández,Mayorista
+2024-12-08,Auriculares BT,Audio,Sur,10,59990,0,824982,Diego Fernández,Mayorista
+2024-12-09,Mouse Inalámbrico,Periféricos,Centro,13,29990,22,418440,María Rodríguez,Online
+2024-12-09,Auriculares BT,Audio,Norte,10,59990,0,825942,María Rodríguez,Mayorista
+2024-12-10,Monitor 27",Periféricos,Occidente,16,349990,0,7714340,María Rodríguez,Mayorista
+2024-12-11,Cargador 65W,Accesorios,Oriente,12,19990,0,330651,María Rodríguez,Corporativo
+2024-12-12,RAM 16GB,Componentes,Centro,17,69990,0,1641014,Andrés Ramírez,Online
+2024-12-12,Laptop Pro,Computadores,Centro,5,899990,0,6209931,Sofía Torres,Corporativo
+2024-12-13,Laptop Pro,Computadores,Norte,14,899990,16,14614225,Ana García,Online
+2024-12-14,Hub USB-C,Accesorios,Norte,16,24990,0,552419,Andrés Ramírez,Mayorista
+2024-12-14,Webcam HD,Periféricos,Sur,16,49990,0,1105699,Ana García,Mayorista
+2024-12-15,SSD 1TB,Almacenamiento,Norte,1,89990,11,110782,Diego Fernández,Online
+2024-12-16,Auriculares BT,Audio,Centro,4,59990,14,285610,Diego Fernández,Mayorista
+2024-12-17,Laptop Pro,Computadores,Norte,14,899990,0,17448286,Laura Sánchez,Mayorista
+2024-12-17,Hub USB-C,Accesorios,Sur,16,24990,0,554018,Carlos López,Corporativo
+2024-12-18,Auriculares BT,Audio,Occidente,5,59990,5,395058,Carlos López,Mayorista
+2024-12-19,Mouse Inalámbrico,Periféricos,Occidente,16,29990,19,539164,Carlos López,Mayorista
+2024-12-20,Hub USB-C,Accesorios,Oriente,13,24990,0,450920,Pedro Martínez,Online
+2024-12-20,SSD 1TB,Almacenamiento,Oriente,13,89990,0,1624715,Laura Sánchez,Corporativo
+2024-12-21,Webcam HD,Periféricos,Norte,18,49990,0,1250390,Pedro Martínez,Online
+2024-12-22,Teclado Mecánico,Periféricos,Occidente,11,79990,0,1223399,Laura Sánchez,Mayorista
+2024-12-22,Monitor 27",Periféricos,Norte,13,349990,17,5253717,Andrés Ramírez,Tienda Física
+2024-12-23,Auriculares BT,Audio,Centro,15,59990,0,1252591,Pedro Martínez,Mayorista
+2024-12-24,SSD 1TB,Almacenamiento,Centro,18,89990,13,1962794,Andrés Ramírez,Mayorista
+2024-12-25,Webcam HD,Periféricos,Sur,19,49990,0,1323655,María Rodríguez,Mayorista
+2024-12-25,RAM 16GB,Componentes,Oriente,13,69990,11,1129163,María Rodríguez,Mayorista
+2024-12-26,SSD 1TB,Almacenamiento,Sur,2,89990,0,251108,Diego Fernández,Online
+2024-12-27,Webcam HD,Periféricos,Oriente,15,49990,19,847900,Laura Sánchez,Online
+2024-12-28,Auriculares BT,Audio,Sur,4,59990,0,335176,Laura Sánchez,Tienda Física
+2024-12-28,Webcam HD,Periféricos,Sur,6,49990,0,419196,Sofía Torres,Online
+2024-12-29,Laptop Pro,Computadores,Oriente,1,899990,0,1258546,Ana García,Online
+2024-12-30,Cargador 65W,Accesorios,Sur,8,19990,0,223760,Sofía Torres,Mayorista
